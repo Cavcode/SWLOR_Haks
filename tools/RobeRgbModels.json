@@ -33393,49 +33393,49 @@
       "parts": [
         "pfd_ra129"
       ],
-      "source_sha256": "50a1ec679387980a2e41b3ca344b8f2c3a9e5b12bf6a4b90df74245b306edf71"
+      "source_sha256": "3082814fb64577032026b8450bf618cd2550ba19d7c0eff0ff1852381c9a7c53"
     },
     "pfe_ra097": {
       "parts": [
         "pfe_ra097"
       ],
-      "source_sha256": "196dfa5e77a69ef217127a36b8932b011b6584e1d804885fe08bec1fa705a650"
+      "source_sha256": "44ea08a8b5f61f55b055851345951932bbb151a72c1288e9c713c3fd95b700d9"
     },
     "pfh_ra113": {
       "parts": [
         "pfh_ra113"
       ],
-      "source_sha256": "fa8accb4eebd685a2b3a08f48147a77715927961fd1937ce0fabd1c18c0c0913"
+      "source_sha256": "4e199f0d290b9f02319473a1a41e053df95ba25426e6767dbc8439e462cb687c"
     },
     "pfo_ra065": {
       "parts": [
         "pfo_ra065"
       ],
-      "source_sha256": "8ee272e7f421c44c7c998451ed1d286cfed072d00a578500ee32306c1d8e345f"
+      "source_sha256": "556ee0bd04f52bc20f879e7b808c0189725d48177b0ba5525f1cab322987f43f"
     },
     "pmd_ra113": {
       "parts": [
         "pmd_ra113"
       ],
-      "source_sha256": "8047d13a2b8b8521dcfe1ad58ee3aa616d44f15d6da5bc2202f5628f9e485d00"
+      "source_sha256": "8eb90402db110e782fe6ef3b7642d0b893e5d9c90722d82ff4319d98959cdfa6"
     },
     "pme_ra081": {
       "parts": [
         "pme_ra081"
       ],
-      "source_sha256": "30651e66a49f17e9779440e53c07a0e0f298ee99ed13fae2122a8e337e341ba9"
+      "source_sha256": "18d7070f296065c10a10328408eb0bab36b47bf861cc4a9b0bc3c3357cef72a0"
     },
     "pmh_ra096": {
       "parts": [
         "pmh_ra096"
       ],
-      "source_sha256": "571779d06e4eb69f92db37b6b525ccba57a30e5b6e6746a3a45bc8a0030ec1fe"
+      "source_sha256": "7f81863977c883f1aa3bccdb800025b5a17680a9c752f53782718ec5e34acb5f"
     },
     "pmo_ra081": {
       "parts": [
         "pmo_ra081"
       ],
-      "source_sha256": "dce291b50de0dabfefaaac83a9fb26727a5e4e6030ff88cfdd426eb62d9ad654"
+      "source_sha256": "1d58c492f7e59e1fef28d28519f6cb6136785310ecf2d4b48beaaf2d56af469d"
     }
   },
   "native_wearer_selection_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -36531,7 +36531,7 @@
     "sw_pt_root/pfa57.mdl": "260ba2a33ee9be4fba40f57e24449e0c81929896f13d4d5e34f65deaa69858d5",
     "sw_pt_root/pfa58.mdl": "3541a95664c689d3f61011c8d304843a9bdea2dbc1ba8cc43bff2d605dd154de",
     "sw_pt_root/pfa59.mdl": "67ca6e67f31fd0872e456f3dd96e69576aaa738d49bd3b95a08c11ca13ad3077",
-    "sw_pt_root/pfd0.mdl": "c4ca283692027ae77bfcd1494fde779205c3364c9be4519c669265ed56c0acfe",
+    "sw_pt_root/pfd0.mdl": "06e4acf528e3a59f0c7cb226ef12d0b6d621fc9b38a17c637e1346711e6cbf55",
     "sw_pt_root/pfd100.mdl": "7e0fb208d19710807ed878005a98f00a472e446beee5119fef6fc93ba89bcfa2",
     "sw_pt_root/pfd101.mdl": "2ba5b68bd85537f026eb212974ae70af58ff7bf3fac3b512bbb78e2fc4c4aee7",
     "sw_pt_root/pfd103.mdl": "16bb38708df578a2c51c58978ba713ebfc0fc859b6b9bb20633ce2dccfe8749c",
@@ -36684,7 +36684,7 @@
     "sw_pt_root/pfd97.mdl": "7f2a50da79bc547fa0b7fd3594bef535bacaa7314ebef371dfa29e65f71bb2d4",
     "sw_pt_root/pfd98.mdl": "cd1c0567b88b5d023ecce97e58fa190fc4ad7448379371b35d89423e323ece2b",
     "sw_pt_root/pfd99.mdl": "ca1ab712f96e05247a57dd9713eace9c83488f0451d9f498000997e3738ddeba",
-    "sw_pt_root/pfe0.mdl": "7c06348eb422d8b11c84fa4b7d580a30122a2f76ca45894a3c72048110e16228",
+    "sw_pt_root/pfe0.mdl": "9a43842898d03e815e3327f377ce01fda6ebed4a5459135bb1d6aeb39192d314",
     "sw_pt_root/pfe100.mdl": "6242eb7ff9d7c095cbc85df0f860ff32c2b0a4c6936146cb57a558e895f69c01",
     "sw_pt_root/pfe101.mdl": "ea6df21f8e436606630e2a945f25d7ddec835491f1d2aa12234b38f501d3d360",
     "sw_pt_root/pfe103.mdl": "503fe6f3bc0e5175115d160faed977a56145e4483727e6d304e285f250c037f3",
@@ -36903,7 +36903,7 @@
     "sw_pt_root/pfg57.mdl": "b964afd81d9ca8c33b8fb6d98b61970ab1d36d9fc9cdfe7e299bcdc16cac2996",
     "sw_pt_root/pfg58.mdl": "3fa5a97b3bc074587a74a008b8444ee34133a1758537ccf932d4a5632429f49a",
     "sw_pt_root/pfg59.mdl": "72ed339a59d6a4ac8d9f61f591c69f1dbec9fda30f2411f548aed536164737fa",
-    "sw_pt_root/pfh0.mdl": "98f8cc6590fbfce075f48966752a25a8f38cbbe32e158cc5a134b8e2b8da5f81",
+    "sw_pt_root/pfh0.mdl": "dbb962f44185133e8efce6a36bc24b2304cac84e792910ee27329a4ac93faa10",
     "sw_pt_root/pfh100.mdl": "5a929be3f5d7da750147945d5bf59ee5f1e586973fc1e94e8c21c659d8406371",
     "sw_pt_root/pfh101.mdl": "618e8925151f32e943f56b037b81905b3749a67b3a8aa943547ee27710b7db6b",
     "sw_pt_root/pfh103.mdl": "6fe703e2675b9b882c76908d315505dfa0a1abfbb3a80113b38c7090dd1a009d",
@@ -37056,7 +37056,7 @@
     "sw_pt_root/pfh97.mdl": "86affb8540e0799e4947999be7ac6e888aada68196faee22fc05381ae41f6d1e",
     "sw_pt_root/pfh98.mdl": "2bfb28ca45e928f2739af971494ec0cba134cbabdaa621629c18d161cc7e597c",
     "sw_pt_root/pfh99.mdl": "7ecc2f0c6a1a70c4c427d35ac60753393c1cb5a74d347570362a44583ccd7045",
-    "sw_pt_root/pfo0.mdl": "de42173585daf19c0d3eb0adbef29238b70f0877c584cc69a86cd0d2048aa9c9",
+    "sw_pt_root/pfo0.mdl": "f7c42f85f59c694e9597ed5d4c124bec807076e7de901d81e4ea447fb7aa8dcd",
     "sw_pt_root/pfo100.mdl": "0350d1faf0532af691beac7bc734cc44791d9f8dce961407bba9dfcafa7117ae",
     "sw_pt_root/pfo101.mdl": "146fd02e2d6723e278152c927271d282d95d0f3cf35b6e59aa3f0e31d140402e",
     "sw_pt_root/pfo103.mdl": "09406e441959b391aa8d7576f396d16f6c332b9eeac2affccfe5fbea1130cccc",
@@ -37271,7 +37271,7 @@
     "sw_pt_root/pma57.mdl": "01345e6ff993f80bf637edad447fc74b4f2665a53aef56b1f44079a404274e19",
     "sw_pt_root/pma58.mdl": "4fe46b501686cbcc5de5f77d75d9a6d73483294832bcb6112d579a67c3e677ef",
     "sw_pt_root/pma59.mdl": "b477e5c7fbafb4d8fd0f98944bc2c036dde3f74eec42a792f0dd00418a82bbf1",
-    "sw_pt_root/pmd0.mdl": "dd4f072a2ca085db40b9572e9c266b2c371ba17514a0754389275874a455275e",
+    "sw_pt_root/pmd0.mdl": "76b1589a4a45f276230c4240e0d7cbda203e2bab08ff3aa4674f90a30a8fef90",
     "sw_pt_root/pmd100.mdl": "d72a5452aea36b87f1aa1350a39da48c3cdc81a048d536a04ff2e5e0866bf481",
     "sw_pt_root/pmd101.mdl": "15f12c0701250cfb212b7ce1188824bcc4d801c49c874110d7415437402dddde",
     "sw_pt_root/pmd103.mdl": "5d84f577a7a869df963222b6ab25479e10b8a488cb3c69222d822a4edc668d87",
@@ -37424,7 +37424,7 @@
     "sw_pt_root/pmd97.mdl": "ff9ceaf311f0249362294e3ca282a90ac76a399c17c9f5d891be1bc900ffb316",
     "sw_pt_root/pmd98.mdl": "26a07ea32a772a51d96b1f2dac855aeb2bb8ab1b7eb06130b79d466e010f65f7",
     "sw_pt_root/pmd99.mdl": "ec4ea2fb1196cbe6d9e5e8e7f2fcfd4fa655b102aefe66d2ee1bb0c39b95a6f6",
-    "sw_pt_root/pme0.mdl": "941172f035d2b501759b32fb8ae87ddf7f85d1c2cd2d846d3fe0b448fef4af2e",
+    "sw_pt_root/pme0.mdl": "9247f15d7ddd07d38c350b95772179c8fef78533e45a3009c031f14f445b70ce",
     "sw_pt_root/pme100.mdl": "95072214b85d217f570be685b787c62ee4d2541ae6aaaeb245a8c2d0a3838789",
     "sw_pt_root/pme101.mdl": "c426b5b74995636d321a045608d950fc05bcc5927f7cf8a8389fd0ec914a845c",
     "sw_pt_root/pme103.mdl": "8a90fae909f7f617919615be00de75937955edeea2ee5ca4e7a7061ee37b801f",
@@ -37639,7 +37639,7 @@
     "sw_pt_root/pmg57.mdl": "9ac598291a20395afcdbdac01f3ad6129845aab099fb89cdb7576a017ae68108",
     "sw_pt_root/pmg58.mdl": "05122435bb3e9a10c9b3df5e98de184a8d501889b3be42008cf17f624a42ee2e",
     "sw_pt_root/pmg59.mdl": "b66866b707640a8abb3a6efa446aa4d002c7b40f1b96593e6bc3ef24a2a991b0",
-    "sw_pt_root/pmh0.mdl": "7d2090678656762393de04db94b104e0c2ad01965d3ad5e811323f3cf0cbca24",
+    "sw_pt_root/pmh0.mdl": "ba1326be7e3422d08837502c8a2b9731dae6df9126f6facf932eaab53798cff9",
     "sw_pt_root/pmh100.mdl": "06f925eda8fd9ab03248996f27db9d8eabeae8401e76e6b73656d5b75d8de36f",
     "sw_pt_root/pmh101.mdl": "a79ac936b867369ee9a0e1c74b4d726f89e0e3b53152e286669313ec82fda521",
     "sw_pt_root/pmh103.mdl": "322da7c6933028fc363feda6395bdbc034f2c7faca26c94b9c8c0e70b8d200ec",
@@ -37793,7 +37793,7 @@
     "sw_pt_root/pmh97.mdl": "ad06d9c45e324dd5ecccf2155d83e2abde8ea4a6cc9e2424bd8e146d4a6fd6c1",
     "sw_pt_root/pmh98.mdl": "2b8497ecb3e2404f31147ee453d64d47ccc6a027fb7f34341aee1dc7e7a494db",
     "sw_pt_root/pmh99.mdl": "bea15c6650821d535743cff0b9ea0b5a30adfc6edf5d1add740bc91e1e8596ee",
-    "sw_pt_root/pmo0.mdl": "f41a4499a001802c68e5ffb7f1b008b307b342a2fc91d20064270da088a40bd4",
+    "sw_pt_root/pmo0.mdl": "637af36852d4b1b6381816d0b570c301d6cd92b54381f3fd8d83184f6d765083",
     "sw_pt_root/pmo100.mdl": "1f01190b86b0a0e0dae100d15fdb4cbc1733dcc38f341b706d490e6b843ad0af",
     "sw_pt_root/pmo101.mdl": "ad4c4fd2e4e83fe9208483ebabf37c24f3c044a2121c07e66d9d2a0ef6ef61d5",
     "sw_pt_root/pmo103.mdl": "56fe4114a37cb83a7973cb164a82cde8b454abb361b905f183b08e85b5e5a7fb",
@@ -38273,15 +38273,15 @@
     "tools/RobeSkeleton.py": "c75ee9e02dd979ce9f2c0513b2a3db984944805c259d935e4a2cd2aca6a805ae",
     "tools/SharedRobeFamilies.py": "4f5668f0911ea9e780271a75d15f38a1d13279979434dbd9fe5598a1901726be",
     "tools/TintMapStockRobes.json": "2f2c8a262441210a1539187288017c7e853722db92301d2347c01f3247c9d99e",
-    "sw_anim_f/pfd_ra129.mdl": "50a1ec679387980a2e41b3ca344b8f2c3a9e5b12bf6a4b90df74245b306edf71",
-    "sw_anim_f/pfe_ra097.mdl": "196dfa5e77a69ef217127a36b8932b011b6584e1d804885fe08bec1fa705a650",
-    "sw_anim_f/pfh_ra113.mdl": "fa8accb4eebd685a2b3a08f48147a77715927961fd1937ce0fabd1c18c0c0913",
-    "sw_anim_f/pfo_ra065.mdl": "8ee272e7f421c44c7c998451ed1d286cfed072d00a578500ee32306c1d8e345f",
-    "sw_anim_m/pmd_ra113.mdl": "8047d13a2b8b8521dcfe1ad58ee3aa616d44f15d6da5bc2202f5628f9e485d00",
-    "sw_anim_m/pme_ra081.mdl": "30651e66a49f17e9779440e53c07a0e0f298ee99ed13fae2122a8e337e341ba9",
-    "sw_anim_m/pmh_ra096.mdl": "571779d06e4eb69f92db37b6b525ccba57a30e5b6e6746a3a45bc8a0030ec1fe",
-    "sw_anim_m/pmo_ra081.mdl": "dce291b50de0dabfefaaac83a9fb26727a5e4e6030ff88cfdd426eb62d9ad654",
-    "tools/ExtendRobeAnimations.py": "386beaa28b06153228b1078665616a45f74cd59ed5309b7341d78e921e14d0c8",
+    "sw_anim_f/pfd_ra129.mdl": "3082814fb64577032026b8450bf618cd2550ba19d7c0eff0ff1852381c9a7c53",
+    "sw_anim_f/pfe_ra097.mdl": "44ea08a8b5f61f55b055851345951932bbb151a72c1288e9c713c3fd95b700d9",
+    "sw_anim_f/pfh_ra113.mdl": "4e199f0d290b9f02319473a1a41e053df95ba25426e6767dbc8439e462cb687c",
+    "sw_anim_f/pfo_ra065.mdl": "556ee0bd04f52bc20f879e7b808c0189725d48177b0ba5525f1cab322987f43f",
+    "sw_anim_m/pmd_ra113.mdl": "8eb90402db110e782fe6ef3b7642d0b893e5d9c90722d82ff4319d98959cdfa6",
+    "sw_anim_m/pme_ra081.mdl": "18d7070f296065c10a10328408eb0bab36b47bf861cc4a9b0bc3c3357cef72a0",
+    "sw_anim_m/pmh_ra096.mdl": "7f81863977c883f1aa3bccdb800025b5a17680a9c752f53782718ec5e34acb5f",
+    "sw_anim_m/pmo_ra081.mdl": "1d58c492f7e59e1fef28d28519f6cb6136785310ecf2d4b48beaaf2d56af469d",
+    "tools/ExtendRobeAnimations.py": "3dea8b08da1814d0bc440d14370844dfc01754689cf088c4f909b672be03ecb6",
     "sw_cr_creature/a_vio_pme0.mdl": "54dc9915e504067434bf2288cbc875be003cd605464a8aa377d46728e8c7885a",
     "sw_cr_creature/a_vio_pmd0.mdl": "8a5e00abac1c8532a614966307e29b08ad0e0a08325e8f3f3294a5944ce09e22",
     "sw_cr_creature/a_vio_pmo0.mdl": "163bdd8c0a1f50ae5dde4a5cdf3eca124a6f102c2c5ee369f8ebf21983cc0ce7",
@@ -38291,7 +38291,9 @@
     "tools/GenerateViolinBowContact.py": "070b685765268444fcb4b9cb246b1d5df0f7a7f93c689bf438b078ff73003454",
     "sw_cr_creature/a_vio_pfh0.mdl": "477cc757f4267666046a92fb74c9a953a35589bd924b01ebfc52c4324d03667e",
     "sw_cr_creature/a_rfl_pfz0.mdl": "7c23edad8ada0c8ed40611de61b824e4d64324fc13c0f4857fcaccd0a3226819",
-    "sw_cr_creature/a_vio_pfz0.mdl": "6b08d746ce5b8f4f48d353a29fcf7b83803314cc310074debaa20929bbd3e03a"
+    "sw_cr_creature/a_vio_pfz0.mdl": "6b08d746ce5b8f4f48d353a29fcf7b83803314cc310074debaa20929bbd3e03a",
+    "sw_pt_root/pfz0.mdl": "2a2685a814a2a38a4bc921e855aa4705820bf63236981b653450d5712433e811",
+    "sw_pt_root/pmz0.mdl": "3a361d104f48c5f80f89bb11feeca713192d6387b91f3bc2ba4c0688b1bb1574"
   },
   "animation_extensions": [
     {
@@ -41761,5 +41763,26 @@
   ],
   "validation_tool_files": {
     "tools/GenerateRobeRgbModels.py": "e3034b0bef2ce4c3cc2d9ee8d9ae301fabaa16c6ce1e8525d799061f87d499e4"
+  },
+  "speeder_rider_clip": "sw_speeder",
+  "speeder_rider_inputs": {
+    "sw_anim_f/pfd_ra129.mdl": "50a1ec679387980a2e41b3ca344b8f2c3a9e5b12bf6a4b90df74245b306edf71",
+    "sw_anim_f/pfe_ra097.mdl": "196dfa5e77a69ef217127a36b8932b011b6584e1d804885fe08bec1fa705a650",
+    "sw_anim_f/pfh_ra113.mdl": "fa8accb4eebd685a2b3a08f48147a77715927961fd1937ce0fabd1c18c0c0913",
+    "sw_anim_f/pfo_ra065.mdl": "8ee272e7f421c44c7c998451ed1d286cfed072d00a578500ee32306c1d8e345f",
+    "sw_anim_m/pmd_ra113.mdl": "8047d13a2b8b8521dcfe1ad58ee3aa616d44f15d6da5bc2202f5628f9e485d00",
+    "sw_anim_m/pme_ra081.mdl": "30651e66a49f17e9779440e53c07a0e0f298ee99ed13fae2122a8e337e341ba9",
+    "sw_anim_m/pmh_ra096.mdl": "571779d06e4eb69f92db37b6b525ccba57a30e5b6e6746a3a45bc8a0030ec1fe",
+    "sw_anim_m/pmo_ra081.mdl": "dce291b50de0dabfefaaac83a9fb26727a5e4e6030ff88cfdd426eb62d9ad654",
+    "sw_pt_root/pfd0.mdl": "c4ca283692027ae77bfcd1494fde779205c3364c9be4519c669265ed56c0acfe",
+    "sw_pt_root/pfe0.mdl": "7c06348eb422d8b11c84fa4b7d580a30122a2f76ca45894a3c72048110e16228",
+    "sw_pt_root/pfh0.mdl": "98f8cc6590fbfce075f48966752a25a8f38cbbe32e158cc5a134b8e2b8da5f81",
+    "sw_pt_root/pfo0.mdl": "de42173585daf19c0d3eb0adbef29238b70f0877c584cc69a86cd0d2048aa9c9",
+    "sw_pt_root/pfz0.mdl": "5ce7e2fdfa2e688510d5ab8606bdb0c14bd9c25cf4a4992436a590060bdbc92d",
+    "sw_pt_root/pmd0.mdl": "dd4f072a2ca085db40b9572e9c266b2c371ba17514a0754389275874a455275e",
+    "sw_pt_root/pme0.mdl": "941172f035d2b501759b32fb8ae87ddf7f85d1c2cd2d846d3fe0b448fef4af2e",
+    "sw_pt_root/pmh0.mdl": "7d2090678656762393de04db94b104e0c2ad01965d3ad5e811323f3cf0cbca24",
+    "sw_pt_root/pmo0.mdl": "f41a4499a001802c68e5ffb7f1b008b307b342a2fc91d20064270da088a40bd4",
+    "sw_pt_root/pmz0.mdl": "f351d9301abd4d993b69dc9b71ff79991d6dd8e1acdbe6132cf739669dbd0ea9"
   }
 }
