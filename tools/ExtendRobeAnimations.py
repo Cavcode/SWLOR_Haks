@@ -609,7 +609,16 @@ def check_installed(manifest, game_data, enforce=True):
             if not base_bank_preserved(before, robes.owned_animation_bytes(old, manifest, active), record):
                 raise ValueError(f"Existing animation bank changed: {old}")
             installed = robes.owned_animation_bytes(new, manifest, active)
-            if installed != make_layer(before, installed, layer_clips(record, new), new):
+            # The speeder adds a named clip to the current rig without changing this extension.
+            extension = installed
+            speeder_clip = manifest.get("speeder_rider_clip")
+            if speeder_clip:
+                bridge = banks.CompiledBridge(installed)
+                if speeder_clip in bridge.clip_names:
+                    extension = bridge.pack(bridge.name, bridge.parent, [
+                        clip for name, clip in zip(bridge.clip_names, bridge.clips) if name != speeder_clip
+                    ])
+            if extension != make_layer(before, extension, layer_clips(record, new), new):
                 raise ValueError(f"Installed extension has unexpected metadata: {new}")
             library = poses.Library(load)
             scoped = SimpleNamespace(model=library.model, owners=library.owners,
